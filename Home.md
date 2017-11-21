@@ -1,14 +1,16 @@
 # MyUnityFrameWork instructions
 Welcome to MyUnityFrameWork  
 This is a powerful framework that encapsulates many of the underlying features that allow you to focus on the development of the game itself  
+Documentation is still complete  
 [Read Chinese Page](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/HomePage-CN)
 
 ## table of Contents
-* Home
-* Resource Management
+* [Home](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki)
+* [Resource Management]()
 * Developer Console
-* UI system
+* [UI system]()
 * Animation system
 * Data, configuration, and persistent data
 * Input Manager
 * SDK Manager
+* Other
