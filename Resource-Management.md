@@ -1,18 +1,18 @@
 # Resource Management
 Framework unified resource management to the Explorer
-Explorer open: Window -> Package Settings Manager
-  
-Click ** "自动添加 Resources 目录下的资源并保存" ** Resources will automatically generate Resources Resources directory under a ResourcesManifest
+Explorer open: Window -> Package Settings Manager  
+  
+Click **"自动添加 Resources 目录下的资源并保存"** Resources will automatically generate Resources Resources directory under a ResourcesManifest  
 
-At the same time will generate a Version file stored in the Resources directory, this file is used to determine the version of the heat update.
+At the same time will generate a Version file stored in the Resources directory, this file is used to determine the version of the heat update.  
 
-** Tip **: Whenever a new file is added to Resources, remember to click the button again
+**Tip**: Whenever a new file is added to Resources, remember to click the button again  
 
 ## Load resources
-All resources are loaded from the ResourceManager class
-Load resources ** only need name, do not need to pass the path **
-So this requires the name of all the files in the project ** Do not repeat **
-  
+All resources are loaded from the ResourceManager class  
+Load resources ** only need name, do not need to pass the path **  
+So this requires the name of all the files in the project ** Do not repeat **  
+  
 `static string ReadTextFile (string textName)` reads a text file and returns its contents
 
 `static object Load (string name)` Load a resource
@@ -25,17 +25,17 @@ So this requires the name of all the files in the project ** Do not repeat **
 
 # Example
 
-`` `Csharp
+```Csharp
 void Update ()
 {
-If (Input.GetKey (KeyCode.A))
-    {
+  if (Input.GetKey (KeyCode.A))
+  {
         GameObject cube = (GameObject) ResourceManager.Load ("Cube");
 
         Instantiate (cube);
+  }
 }
-}
-`` `
+```
 # Bundle loaded
 The document is perfect
 
