@@ -1,6 +1,6 @@
 # Resource Management
 Framework unified resource management to the Explorer
-Explorer open: Window -> Package Settings Manager  
+Explorer open: Window -> 打包设置管理器  
   
 Click **"自动添加 Resources 目录下的资源并保存"** Resources will automatically generate Resources Resources directory under a ResourcesManifest  
 
