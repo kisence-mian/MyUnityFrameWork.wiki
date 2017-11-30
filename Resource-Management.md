@@ -37,7 +37,7 @@ void Update ()
 }
 ```
 # Bundle loaded
-The document is perfect
+The document is being completed
 
 # Hot update
-The document is perfect
+The document is being completed
