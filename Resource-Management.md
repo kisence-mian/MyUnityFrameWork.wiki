@@ -1,8 +1,8 @@
 # Resource Management
 Framework unified resource management to the Explorer
-Explorer open: Window -> 打包设置管理器  
+Explorer open: Window -> 打包设置管理器(Package Settings Manager)  
   
-Click **"自动添加 Resources 目录下的资源并保存"** Resources will automatically generate Resources Resources directory under a ResourcesManifest  
+Click **"自动添加 Resources 目录下的资源并保存"**(Resources automatically added Resources directory and save) Resources will automatically generate Resources Resources directory under a ResourcesManifest  
 
 At the same time will generate a Version file stored in the Resources directory, this file is used to determine the version of the heat update.  
 
