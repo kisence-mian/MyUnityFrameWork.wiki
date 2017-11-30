@@ -22,10 +22,10 @@ UIType is divided into five kinds of GameUI, Fixed, Normal, Top Bar, Pop Up
 Choose whether or not to use Lua, and if so, automatically bind the Lua adaptation script and create the corresponding Lua file.  
 If not, C # scripts are automatically created and bound.  
     
-After entering the UI's name correctly, click 创建UI脚本(Create UI Script) and the framework will automatically create a class named UIName + Window suffix in the Script / UI / UINameWindow folder.  
-After Unity compiles and completes, clicks 创建UI(Create UI), will establish a bound UINameWindow presupposes under Resources / UI / UINameWindow folder automatically.  
+After entering the UI's name correctly, click **创建UI脚本**(Create UI Script) and the framework will automatically create a class named UIName + Window suffix in the Script / UI / UINameWindow folder.  
+After Unity compiles and completes, clicks **创建UI**(Create UI), will establish a bound UINameWindow presupposes under Resources / UI / UINameWindow folder automatically.  
 
-After creating a new UI, remember to rebuild the inventory under 打包设置管理器(Package Settings Manager).
+After creating a new UI, remember to rebuild the inventory under **打包设置管理器**(Package Settings Manager).
 
 ### Create UI Template:
 The document is being completed.
@@ -35,7 +35,7 @@ The document is being completed.
 
 # API
 UI is managed by UIManager  
-  
+  
 Open a UI  
 `public static UIWindowBase OpenUIWindow (string UIName, UICallBack callback = null, params object [] objs)`  
 Open a specified type of UI  
