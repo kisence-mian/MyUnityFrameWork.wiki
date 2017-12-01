@@ -11,7 +11,7 @@ Click **创建UIManager**(Create UIManager)
 ### Create UI:
 Select **创建UI**(Create UI) tab:
 Enter UI Name,  
-Select UIType, UIType used to set the occlusion between the UI, this can also be created in the good pre-change.  
+Select UIType, UIType used to set the occlusion between the UI, this can also be created in the perfab.  
 UIType is divided into five kinds of GameUI, Fixed, Normal, Top Bar, Pop Up  
 　GameUI at the bottom of the UI hierarchy, generally used for the blood inside the game, floating UI.  
 　Fixed above the GameUI layer, generally used for resident UIs such as the main city UI.  
