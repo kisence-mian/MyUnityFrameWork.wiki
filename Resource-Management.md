@@ -37,7 +37,13 @@ void Update ()
 }
 ```
 # Bundle loaded
-The document is being completed
+If you want to use AssetsBundle, you need to first package your assets into AssetsBundle
+
+the specific method is in Window->打包设置编辑器 (package settings editor) ->自动添加Resource目录下的资源并保存 (automatically add resources under the Resource directory and save) ->打包 (package)
+
+After you update your resources, remember to re-package your AssetsBundle, If you think the whole package time is too long， you can individually package a resource
+
+I recommend using Resource mode during development and AssetsBundle mode at release time
 
 # Hot update
 The document is being completed
