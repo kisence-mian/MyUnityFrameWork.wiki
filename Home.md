@@ -6,7 +6,7 @@ Documentation is still complete
 
 ## table of Contents
 * [Home](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki)
-* [Resource Management]()
+* [Resource Management](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Resource-Management)
 * Developer Console
 * [UI system](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/UI-System)
 * Animation system
