@@ -1,6 +1,7 @@
 # Data
 ## editor tool
-Open the editor interface via Window -> 数据编辑器(Data Editor)  
+Open Data Editor  
+Window -> 数据编辑器(Data Editor)  
 
 In the 新增数据(new data) tab, enter the data name(数据名) and primary key name (主键) to create data tables, data tables will be placed Resources/Data directory, support recursive directory
 After building in the current data(当前数据) options, select the data you just created, edit data(编辑数据) tab, edit the fields you want  
