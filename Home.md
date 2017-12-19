@@ -9,6 +9,10 @@ Documentation is still complete
 * [Resource Management](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Resource-Management)
 * Developer Console
 * [UI system](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/UI-System)
+* Beginner's guide
+* Lua
+* Game Object Manager
+* Audio Manager
 * Animation system
 * [Data](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Data) 
 * [Configuration](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Configuration)
