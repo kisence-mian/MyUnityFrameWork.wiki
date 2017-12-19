@@ -10,7 +10,9 @@ Documentation is still complete
 * Developer Console
 * [UI system](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/UI-System)
 * Animation system
-* Data, configuration, and persistent data
+* [Data](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Data) 
+* [Configuration](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Configuration)
+* [Persistent data](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Persistent-Data)
 * Input Manager
 * SDK Manager
 * Other
