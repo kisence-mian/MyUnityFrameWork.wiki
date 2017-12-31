@@ -11,8 +11,8 @@ Documentation is still complete
 * [UI system](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/UI-System)
 * [Beginner's guide](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Beginner's-guide)
 * [Lua](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/LUA-en)
-* Game Object Manager
-* Audio Manager
+* [Game Object Manager](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/GameObjectManager)
+* [Audio Manager](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/AudioManager)
 * Animation system
 * [Data](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Data) 
 * [Configuration](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Configuration)
