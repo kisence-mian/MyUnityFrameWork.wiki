@@ -10,7 +10,7 @@ Documentation is still complete
 * Developer Console
 * [UI system](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/UI-System)
 * [Beginner's guide](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Beginner's-guide)
-* Lua
+* [Lua](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/LUA-en)
 * Game Object Manager
 * Audio Manager
 * Animation system
