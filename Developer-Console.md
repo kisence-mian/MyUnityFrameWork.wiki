@@ -1,6 +1,6 @@
 # Start method
      In the ApplicationManager will QuickLunch set to False, start the game you can see the Developer Console  
-     Or press the 6 fingers in the game or press F1, click to open the background, restart the game can also see the Developer Console
+     Or press the 6 fingers in the game or press F1, click to 开启后台(open the background), restart the game can also see the Developer Console
 
 # Normal start
 Click 正常启动(Normal Startup) to close the Developer Console and enter the game.
