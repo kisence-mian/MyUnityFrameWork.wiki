@@ -7,13 +7,13 @@ Documentation is still complete
 ## table of Contents
 * [Home](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki)
 * [Resource Management](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Resource-Management)
-* Developer Console
+* [Developer Console](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Developer-Console)  
 * [UI system](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/UI-System)
 * [Beginner's guide](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Beginner's-guide)
 * [Lua](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/LUA-en)
 * [Game Object Manager](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/GameObjectManager)
 * [Audio Manager](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/AudioManager)
-* Animation system
+* [Animation system](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Animation-system)
 * [Data](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Data) 
 * [Configuration](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Configuration)
 * [Persistent data](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Persistent-Data)
