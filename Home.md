@@ -17,6 +17,7 @@ Documentation is still complete
 * [Data](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Data) 
 * [Configuration](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Configuration)
 * [Persistent data](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Persistent-Data)
+* Language Manager
 * Input Manager
 * SDK Manager
 * Other
