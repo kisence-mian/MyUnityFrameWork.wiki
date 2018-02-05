@@ -18,7 +18,7 @@ Documentation is still complete
 * [Configuration](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Configuration)
 * [Persistent data](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Persistent-Data)
 * [Event System](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Event-System)
-* Language Manager
+* [Language Manager](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/Language-manager)
 * Input Manager
 * SDK Manager
 * Other
