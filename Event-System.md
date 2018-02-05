@@ -17,7 +17,7 @@ The framework provides `GlobalEvent` classes to dispatch events
 **generic method**  
 `static void AddTypeEvent <T> (EventHandle <T> handle, bool isUseOnce = false)` Register an event listener  
 `static void RemoveTypeEvent <T> (EventHandle <T> handle, bool isUseOnce = false)` Removes an event listener  
-`static void RemoveTypeEvent <b> (bool isUseOnce = false)` Remove some kind of event listener  
+`static void RemoveTypeEvent <T> (bool isUseOnce = false)` Remove some kind of event listener  
 `static void DispatchTypeEvent <T> (T e, params object [] args)` Dispatch events  
 
 `static void RemoveAllEvent ()` Removes all event listeners  
