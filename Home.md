@@ -2,7 +2,7 @@
 Welcome to MyUnityFrameWork  
 This is a powerful framework that encapsulates many of the underlying features that allow you to focus on the development of the game itself  
 Documentation is still complete  
-[Read Chinese Page](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/HomePage-CN)
+[Read Chinese Page](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki/%E9%A6%96%E9%A1%B5)
 
 ## table of Contents
 * [Home](https://github.com/GaoKaiHaHa/MyUnityFrameWork/wiki)
