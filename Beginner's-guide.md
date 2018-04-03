@@ -15,6 +15,7 @@ The role of these two steps is:
 The default fields are:  
 StartPoint bool marks whether it is the starting point  
 EndPoint bool mark is the end point  
+ClosePoint bool mark is the Close point  
 Premise string Prerequisite guide ID  
 NextGuide string Next guide ID, the default is the next guide if empty  
 CallToNext bool Whether to accept the call to the next step  
@@ -59,3 +60,6 @@ If any UI needs to be highlighted, set its SortLayer to Guide so that the UI wil
 * After a GuideSystem starts,The GuideSystem listens for UI open events
 * If it is the one required by the current guide and passes the guide judgment condition (rewritable) function, a guide mask is popped up, a guide operation is performed, the target object is highlighted, and other custom content,
 * When the player clicks or calls, the end of the guide and the next step to judge, if the corresponding conditions are satisfied, then empty the step of the operation before the implementation of the next step or exit
+
+# Tips
+If you need the highlighted object to be active == false during novice boot execution, it may cause the canvas.overrideSorting setting to fail
